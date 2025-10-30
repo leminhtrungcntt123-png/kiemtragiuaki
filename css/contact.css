@@ -1,0 +1,39 @@
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#contactForm input[type="text"],
+#contactForm input[type="email"],
+#contactForm select,
+#contactForm textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#contactForm textarea {
+    height: 100px;
+    resize: none;
+}
+
+#contactForm button {
+    background-color: #000;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#contactForm button:hover {
+    background-color: #333;
+}
+
+#error-message {
+    color: red;
+    margin-top: 10px;
+}
